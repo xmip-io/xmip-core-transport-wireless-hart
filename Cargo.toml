@@ -3,7 +3,7 @@ name = "xmip-core-transport-wireless-hart"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-transport-wireless-hart"
+repository = "https://github.com/xmip-io/xmip-core-transport-wireless-hart"
 description = "WirelessHART transport: the HART command set in TDMA-framed DLPDUs over IEEE 802.15.4 — a Stream written and read in chunks through the device-specific commands hart defines, the network and transport layers around them; an 802.15.4 interface of Linux's kernel, or a loopback radio and its slots in process. A xmip-core-transport technology."
 publish.workspace = true
 
